@@ -1,0 +1,56 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "username": "travelwithme",
+      "userProfile": "https://randomuser.me/api/portraits/women/10.jpg",
+      "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4",
+      "caption": "Exploring the beautiful mountains! 🏞️ #travel #adventure",
+      "likes": 2450,
+      "comments": [
+        { "user": "nature_lover", "text": "So stunning! Where is this place?" },
+        { "user": "wanderlust", "text": "Adding this to my bucket list!" }
+      ],
+      "createdAt": "2025-09-13T10:30:00Z"
+    },
+    {
+      "id": "2",
+      "username": "foodie_delights",
+      "userProfile": "https://randomuser.me/api/portraits/men/5.jpg",
+      "videoUrl": "https://www.w3schools.com/html/movie.mp4",
+      "caption": "Best homemade pasta recipe 🍝 #foodie #homemade",
+      "likes": 3890,
+      "comments": [
+        { "user": "chefmaster", "text": "Looks delicious! Recipe please!" },
+        { "user": "eating_addict", "text": "Yum! I need this ASAP!" }
+      ],
+      "createdAt": "2025-09-12T18:15:00Z"
+    },
+    {
+      "id": "3",
+      "username": "fitness_freak",
+      "userProfile": "https://randomuser.me/api/portraits/women/22.jpg",
+      "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4",
+      "caption": "Stay fit, stay healthy! 💪 #fitness #workout",
+      "likes": 5120,
+      "comments": [
+        { "user": "strong_body", "text": "Inspirational! Keep it up!" },
+        { "user": "healthcoach", "text": "Great tips for beginners!" }
+      ],
+      "createdAt": "2025-09-11T07:45:00Z"
+    },
+    {
+      "id": "4",
+      "username": "tech_insider",
+      "userProfile": "https://randomuser.me/api/portraits/men/8.jpg",
+      "videoUrl": "https://www.w3schools.com/html/movie.mp4",
+      "caption": "The latest gadgets you need in 2025 📱💻 #tech #gadgets",
+      "likes": 4105,
+      "comments": [
+        { "user": "gadgetgeek", "text": "Can't wait to try this out!" },
+        { "user": "techie", "text": "Awesome review, thanks for sharing!" }
+      ],
+      "createdAt": "2025-09-10T14:20:00Z"
+    }
+  ]
+}
